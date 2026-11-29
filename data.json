@@ -680,7 +680,7 @@
     "Charlie Woerner"
    ],
    "kickoff": "2026-11-29T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "BAL": {
@@ -695,7 +695,7 @@
     "Matt Hibner"
    ],
    "kickoff": "2026-11-29T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "BUF": {
@@ -756,7 +756,7 @@
     "Drew Sample"
    ],
    "kickoff": "2026-11-29T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "CLE": {
@@ -845,7 +845,7 @@
     "Dalton Schultz"
    ],
    "kickoff": "2026-11-29T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "IND": {
@@ -861,7 +861,7 @@
     "Tyler Warren"
    ],
    "kickoff": "2026-11-29T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "JAX": {
@@ -875,7 +875,7 @@
     "Brenton Strange"
    ],
    "kickoff": "2026-11-29T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "KC": {
@@ -948,7 +948,7 @@
     "Greg Dulcich"
    ],
    "kickoff": "2026-11-29T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "MIN": {
@@ -962,7 +962,7 @@
     "T.J. Hockenson"
    ],
    "kickoff": "2026-11-29T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "NE": {
@@ -991,7 +991,7 @@
     "Juwan Johnson"
    ],
    "kickoff": "2026-11-29T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "NYG": {
@@ -1005,7 +1005,7 @@
     "Isaiah Likely"
    ],
    "kickoff": "2026-11-29T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "NYJ": {
@@ -1020,7 +1020,7 @@
     "Jeremy Ruckert"
    ],
    "kickoff": "2026-11-29T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "PHI": {
@@ -1105,7 +1105,7 @@
     "Gunnar Helm"
    ],
    "kickoff": "2026-11-29T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "WSH": {
