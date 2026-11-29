@@ -686,6 +686,7 @@
   "BAL": {
    "backups": [
     "Josh Cuevas",
+    "Nick Vannett",
     "Durham Smythe"
    ],
    "game": "BAL @ HOU",
@@ -761,6 +762,8 @@
   "CLE": {
    "backups": [
     "Blake Whiteheart",
+    "Zaire Mitchell-Paden",
+    "Carsen Ryan",
     "Joe Royer"
    ],
    "game": "LV @ CLE",
@@ -798,7 +801,7 @@
     "Evan Engram"
    ],
    "kickoff": "2026-11-27T15:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "DET": {
@@ -922,7 +925,8 @@
   "LV": {
    "backups": [
     "Michael Mayer",
-    "Ian Thomas"
+    "Ian Thomas",
+    "Carter Runyon"
    ],
    "game": "LV @ CLE",
    "ineligible": [
@@ -979,6 +983,7 @@
    "backups": [
     "Noah Fant",
     "Oscar Delp",
+    "Treyton Welch",
     "Moliki Matavao"
    ],
    "game": "NO @ CIN",
@@ -991,9 +996,9 @@
   },
   "NYG": {
    "backups": [
+    "Thomas Fidone II",
     "Theo Johnson",
-    "Chris Manhertz",
-    "Thomas Fidone II"
+    "Chris Manhertz"
    ],
    "game": "NYG @ IND",
    "ineligible": [
@@ -1043,7 +1048,7 @@
     "Darnell Washington"
    ],
    "kickoff": "2026-11-27T15:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "SEA": {
