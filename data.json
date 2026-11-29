@@ -666,7 +666,7 @@
     "Elijah Higgins"
    ],
    "kickoff": "2026-11-29T16:25:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "ATL": {
@@ -1062,7 +1062,7 @@
     "AJ Barner"
    ],
    "kickoff": "2026-11-29T16:25:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "SF": {
@@ -1076,7 +1076,7 @@
     "George Kittle"
    ],
    "kickoff": "2026-11-29T16:25:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "TB": {
@@ -1119,7 +1119,7 @@
     "John Bates"
    ],
    "kickoff": "2026-11-29T16:25:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   }
  },
