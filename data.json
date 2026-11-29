@@ -904,7 +904,7 @@
     "Charlie Kolar"
    ],
    "kickoff": "2026-11-29T16:05:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "LAR": {
@@ -976,7 +976,7 @@
     "Hunter Henry"
    ],
    "kickoff": "2026-11-29T16:05:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "NO": {
