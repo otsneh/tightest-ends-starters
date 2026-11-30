@@ -771,7 +771,7 @@
     "Harold Fannin Jr."
    ],
    "kickoff": "2026-11-29T20:20:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "DAL": {
@@ -933,7 +933,7 @@
     "Brock Bowers"
    ],
    "kickoff": "2026-11-29T20:20:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "MIA": {
