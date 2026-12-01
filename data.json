@@ -724,7 +724,7 @@
     "Tommy Tremble"
    ],
    "kickoff": "2026-11-30T20:15:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "CHI": {
@@ -1090,7 +1090,7 @@
     "Cade Otton"
    ],
    "kickoff": "2026-11-30T20:15:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "TEN": {
