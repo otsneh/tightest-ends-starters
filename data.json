@@ -618,7 +618,7 @@
     "Charlie Woerner"
    ],
    "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "BAL": {
@@ -679,7 +679,7 @@
     "Colston Loveland"
    ],
    "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "CIN": {
@@ -695,7 +695,7 @@
     "Drew Sample"
    ],
    "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "CLE": {
@@ -710,7 +710,7 @@
     "Harold Fannin Jr."
    ],
    "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "DAL": {
@@ -753,7 +753,7 @@
     "Sam LaPorta"
    ],
    "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "GB": {
@@ -769,7 +769,7 @@
     "Tucker Kraft"
    ],
    "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "HOU": {
@@ -814,7 +814,7 @@
     "Brenton Strange"
    ],
    "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "KC": {
@@ -843,7 +843,7 @@
     "Charlie Kolar"
    ],
    "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "LAR": {
@@ -930,7 +930,7 @@
     "Juwan Johnson"
    ],
    "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "NYG": {
@@ -944,7 +944,7 @@
     "Isaiah Likely"
    ],
    "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "NYJ": {
@@ -1015,7 +1015,7 @@
     "George Kittle"
    ],
    "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "TB": {
@@ -1029,7 +1029,7 @@
     "Cade Otton"
    ],
    "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "TEN": {
@@ -1044,7 +1044,7 @@
     "Gunnar Helm"
    ],
    "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "WSH": {
@@ -1058,7 +1058,7 @@
     "John Bates"
    ],
    "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   }
  },
