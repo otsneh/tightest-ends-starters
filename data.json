@@ -647,7 +647,7 @@
     "Dalton Kincaid"
    ],
    "kickoff": "2026-12-06T16:25:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "CAR": {
@@ -662,7 +662,7 @@
     "Tommy Tremble"
    ],
    "kickoff": "2026-12-06T16:25:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "CHI": {
@@ -902,7 +902,7 @@
     "T.J. Hockenson"
    ],
    "kickoff": "2026-12-06T16:25:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "NE": {
@@ -916,7 +916,7 @@
     "Hunter Henry"
    ],
    "kickoff": "2026-12-06T16:25:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "NO": {
