@@ -604,7 +604,7 @@
     "Elijah Higgins"
    ],
    "kickoff": "2026-12-06T16:05:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "ATL": {
@@ -740,7 +740,7 @@
     "Evan Engram"
    ],
    "kickoff": "2026-12-06T16:05:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "DET": {
@@ -888,7 +888,7 @@
     "Greg Dulcich"
    ],
    "kickoff": "2026-12-06T16:05:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "MIN": {
@@ -974,7 +974,7 @@
     "Dallas Goedert"
    ],
    "kickoff": "2026-12-06T16:05:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "PIT": {
