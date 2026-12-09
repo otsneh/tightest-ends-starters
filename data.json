@@ -19,16 +19,16 @@
    "team": "LAR"
   },
   {
-   "player": "Michael Trigg",
-   "player_id": "13401",
-   "rank": 4,
-   "team": "DAL"
-  },
-  {
    "player": "Eric Ebron",
    "player_id": "2118",
-   "rank": 5,
+   "rank": 4,
    "team": "PIT"
+  },
+  {
+   "player": "Jelani Woods",
+   "player_id": "8219",
+   "rank": 5,
+   "team": "NYJ"
   },
   {
    "player": "Nick Kallerup",
@@ -79,442 +79,176 @@
    "team": "JAX"
   },
   {
+   "player": "Carter Runyon",
+   "player_id": "13122",
+   "rank": 14,
+   "team": "LV"
+  },
+  {
    "player": "Patrick Murtagh",
    "player_id": "11245",
-   "rank": 14,
+   "rank": 15,
    "team": "NO"
+  },
+  {
+   "player": "Nick Vannett",
+   "player_id": "3258",
+   "rank": 16,
+   "team": "BAL"
   },
   {
    "player": "Caleb Lohner",
    "player_id": "12735",
-   "rank": 15,
+   "rank": 17,
    "team": "DEN"
+  },
+  {
+   "player": "Ian Thomas",
+   "player_id": "4995",
+   "rank": 18,
+   "team": "LV"
+  },
+  {
+   "player": "Pharaoh Brown",
+   "player_id": "4443",
+   "rank": 19,
+   "team": "IND"
   },
   {
    "player": "Ben Sims",
    "player_id": "11082",
-   "rank": 16,
+   "rank": 20,
    "team": "SEA"
   },
   {
    "player": "John FitzPatrick",
    "player_id": "8500",
-   "rank": 17,
+   "rank": 21,
    "team": "KC"
   },
   {
    "player": "Bronson Kaufusi",
    "player_id": "3239",
-   "rank": 18,
+   "rank": 22,
    "team": "GB"
   },
   {
    "player": "Drake Dabney",
    "player_id": "13210",
-   "rank": 19,
+   "rank": 23,
    "team": "GB"
   },
   {
    "player": "Miles Kitselman",
    "player_id": "13431",
-   "rank": 20,
+   "rank": 24,
    "team": "DET"
   },
   {
    "player": "Joel Wilson",
    "player_id": "11113",
-   "rank": 21,
+   "rank": 25,
    "team": "TEN"
   },
   {
    "player": "Jared Wiley",
    "player_id": "11595",
-   "rank": 22,
+   "rank": 26,
    "team": "KC"
-  },
-  {
-   "player": "Princeton Fant",
-   "player_id": "11508",
-   "rank": 23,
-   "team": "DAL"
-  },
-  {
-   "player": "Hunter Long",
-   "player_id": "7535",
-   "rank": 24,
-   "team": "ARI"
   },
   {
    "player": "Brevin Jordan",
    "player_id": "7568",
-   "rank": 25,
+   "rank": 27,
    "team": "HOU"
+  },
+  {
+   "player": "Oscar Delp",
+   "player_id": "13319",
+   "rank": 28,
+   "team": "NO"
   },
   {
    "player": "Elijah Arroyo",
    "player_id": "12521",
-   "rank": 26,
+   "rank": 29,
    "team": "SEA"
   },
   {
    "player": "Julian Hill",
    "player_id": "11371",
-   "rank": 27,
+   "rank": 30,
    "team": "NE"
   },
   {
    "player": "Bauer Sharp",
    "player_id": "13308",
-   "rank": 28,
+   "rank": 31,
    "team": "TB"
+  },
+  {
+   "player": "Carson Towt",
+   "player_id": "13407",
+   "rank": 32,
+   "team": "IND"
   },
   {
    "player": "Justin Joly",
    "player_id": "13400",
-   "rank": 29,
+   "rank": 33,
    "team": "MIA"
   },
   {
    "player": "David Martin-Robinson",
    "player_id": "12357",
-   "rank": 30,
+   "rank": 34,
    "team": "TEN"
   },
   {
    "player": "Devin Culp",
    "player_id": "11820",
-   "rank": 31,
+   "rank": 35,
    "team": "MIN"
   },
   {
    "player": "Cole Kmet",
    "player_id": "6826",
-   "rank": 32,
+   "rank": 36,
    "team": "CHI"
+  },
+  {
+   "player": "Evan Svoboda",
+   "player_id": "13630",
+   "rank": 37,
+   "team": "NO"
+  },
+  {
+   "player": "Ty Pezza",
+   "player_id": "13705",
+   "rank": 38,
+   "team": "BAL"
   },
   {
    "player": "Moliki Matavao",
    "player_id": "12480",
-   "rank": 33,
-   "team": "NO"
-  },
-  {
-   "player": "Tip Reiman",
-   "player_id": "11716",
-   "rank": 34,
-   "team": "ARI"
-  },
-  {
-   "player": "Kylen Granson",
-   "player_id": "7602",
-   "rank": 35,
-   "team": "TEN"
-  },
-  {
-   "player": "Hayden Rucci",
-   "player_id": "12389",
-   "rank": 36,
-   "team": "PHI"
-  },
-  {
-   "player": "Thomas Gordon",
-   "player_id": "13249",
-   "rank": 37,
-   "team": "DET"
-  },
-  {
-   "player": "Will Kacmarek",
-   "player_id": "13434",
-   "rank": 38,
-   "team": "MIA"
-  },
-  {
-   "player": "Treyton Welch",
-   "player_id": "12079",
    "rank": 39,
    "team": "NO"
   },
   {
-   "player": "Joshua Simon",
-   "player_id": "12883",
+   "player": "Jack Doyle",
+   "player_id": "1706",
    "rank": 40,
-   "team": "CAR"
+   "team": "IND"
   }
  ],
  "bye": [
-  "BAL",
-  "IND",
-  "LV",
-  "NYJ"
+  "ARI",
+  "DAL"
  ],
  "ineligible": [
   {
-   "game": "KC @ LAR",
-   "kickoff": "2026-12-03T20:15:00-05:00",
-   "player": "Travis Kelce",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "KC"
-  },
-  {
-   "game": "KC @ LAR",
-   "kickoff": "2026-12-03T20:15:00-05:00",
-   "player": "Colby Parkinson",
-   "sources": [
-    "Club"
-   ],
-   "team": "LAR"
-  },
-  {
-   "game": "KC @ LAR",
-   "kickoff": "2026-12-03T20:15:00-05:00",
-   "player": "Tyler Higbee",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "LAR"
-  },
-  {
-   "game": "DET @ ATL",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "Charlie Woerner",
-   "sources": [
-    "Club"
-   ],
-   "team": "ATL"
-  },
-  {
-   "game": "DET @ ATL",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "Kyle Pitts Sr.",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "ATL"
-  },
-  {
-   "game": "JAX @ CHI",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "Colston Loveland",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "CHI"
-  },
-  {
-   "game": "CIN @ CLE",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "Drew Sample",
-   "sources": [
-    "Club"
-   ],
-   "team": "CIN"
-  },
-  {
-   "game": "CIN @ CLE",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "Mike Gesicki",
-   "sources": [
-    "ESPN"
-   ],
-   "team": "CIN"
-  },
-  {
-   "game": "CIN @ CLE",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "Harold Fannin Jr.",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "CLE"
-  },
-  {
-   "game": "DET @ ATL",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "Sam LaPorta",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "DET"
-  },
-  {
-   "game": "GB @ NO",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "Tucker Kraft",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "GB"
-  },
-  {
-   "game": "JAX @ CHI",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "Brenton Strange",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "JAX"
-  },
-  {
-   "game": "LAC @ TB",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "Charlie Kolar",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "LAC"
-  },
-  {
-   "game": "GB @ NO",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "Juwan Johnson",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "NO"
-  },
-  {
-   "game": "SF @ NYG",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "Isaiah Likely",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "NYG"
-  },
-  {
-   "game": "SF @ NYG",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "George Kittle",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "SF"
-  },
-  {
-   "game": "LAC @ TB",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "Cade Otton",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "TB"
-  },
-  {
-   "game": "WSH @ TEN",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "Gunnar Helm",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "TEN"
-  },
-  {
-   "game": "WSH @ TEN",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "Chig Okonkwo",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "WSH"
-  },
-  {
-   "game": "WSH @ TEN",
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "player": "John Bates",
-   "sources": [
-    "Club"
-   ],
-   "team": "WSH"
-  },
-  {
-   "game": "PHI @ ARI",
-   "kickoff": "2026-12-06T16:05:00-05:00",
-   "player": "Elijah Higgins",
-   "sources": [
-    "Club"
-   ],
-   "team": "ARI"
-  },
-  {
-   "game": "PHI @ ARI",
-   "kickoff": "2026-12-06T16:05:00-05:00",
-   "player": "Trey McBride",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "ARI"
-  },
-  {
-   "game": "MIA @ DEN",
-   "kickoff": "2026-12-06T16:05:00-05:00",
-   "player": "Evan Engram",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "DEN"
-  },
-  {
-   "game": "MIA @ DEN",
-   "kickoff": "2026-12-06T16:05:00-05:00",
-   "player": "Greg Dulcich",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "MIA"
-  },
-  {
-   "game": "PHI @ ARI",
-   "kickoff": "2026-12-06T16:05:00-05:00",
-   "player": "Dallas Goedert",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "PHI"
-  },
-  {
-   "game": "BUF @ NE",
-   "kickoff": "2026-12-06T16:25:00-05:00",
-   "player": "Dalton Kincaid",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "BUF"
-  },
-  {
-   "game": "CAR @ MIN",
-   "kickoff": "2026-12-06T16:25:00-05:00",
-   "player": "Tommy Tremble",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "CAR"
-  },
-  {
-   "game": "CAR @ MIN",
-   "kickoff": "2026-12-06T16:25:00-05:00",
+   "game": "MIN @ NE",
+   "kickoff": "2026-12-10T20:15:00-05:00",
    "player": "T.J. Hockenson",
    "sources": [
     "ESPN",
@@ -523,8 +257,8 @@
    "team": "MIN"
   },
   {
-   "game": "BUF @ NE",
-   "kickoff": "2026-12-06T16:25:00-05:00",
+   "game": "MIN @ NE",
+   "kickoff": "2026-12-10T20:15:00-05:00",
    "player": "Hunter Henry",
    "sources": [
     "ESPN",
@@ -533,8 +267,114 @@
    "team": "NE"
   },
   {
-   "game": "HOU @ PIT",
-   "kickoff": "2026-12-06T20:20:00-05:00",
+   "game": "ATL @ CLE",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Charlie Woerner",
+   "sources": [
+    "Club"
+   ],
+   "team": "ATL"
+  },
+  {
+   "game": "ATL @ CLE",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Kyle Pitts Sr.",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "ATL"
+  },
+  {
+   "game": "TB @ BAL",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Mark Andrews",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "BAL"
+  },
+  {
+   "game": "TB @ BAL",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Matt Hibner",
+   "sources": [
+    "Club"
+   ],
+   "team": "BAL"
+  },
+  {
+   "game": "NO @ CAR",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Tommy Tremble",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "CAR"
+  },
+  {
+   "game": "CHI @ MIA",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Colston Loveland",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "CHI"
+  },
+  {
+   "game": "KC @ CIN",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Drew Sample",
+   "sources": [
+    "Club"
+   ],
+   "team": "CIN"
+  },
+  {
+   "game": "KC @ CIN",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Mike Gesicki",
+   "sources": [
+    "ESPN"
+   ],
+   "team": "CIN"
+  },
+  {
+   "game": "ATL @ CLE",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Harold Fannin Jr.",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "CLE"
+  },
+  {
+   "game": "DEN @ NYJ",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Evan Engram",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "DEN"
+  },
+  {
+   "game": "TEN @ DET",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Sam LaPorta",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "DET"
+  },
+  {
+   "game": "HOU @ WSH",
+   "kickoff": "2026-12-13T13:00:00-05:00",
    "player": "Dalton Schultz",
    "sources": [
     "ESPN"
@@ -542,8 +382,223 @@
    "team": "HOU"
   },
   {
-   "game": "HOU @ PIT",
-   "kickoff": "2026-12-06T20:20:00-05:00",
+   "game": "IND @ PHI",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Tyler Warren",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "IND"
+  },
+  {
+   "game": "KC @ CIN",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Travis Kelce",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "KC"
+  },
+  {
+   "game": "CHI @ MIA",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Greg Dulcich",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "MIA"
+  },
+  {
+   "game": "NO @ CAR",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Juwan Johnson",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "NO"
+  },
+  {
+   "game": "DEN @ NYJ",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Jeremy Ruckert",
+   "sources": [
+    "Club"
+   ],
+   "team": "NYJ"
+  },
+  {
+   "game": "DEN @ NYJ",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Mason Taylor",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "NYJ"
+  },
+  {
+   "game": "IND @ PHI",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Dallas Goedert",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "PHI"
+  },
+  {
+   "game": "TB @ BAL",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Cade Otton",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "TB"
+  },
+  {
+   "game": "TEN @ DET",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Gunnar Helm",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "TEN"
+  },
+  {
+   "game": "HOU @ WSH",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "Chig Okonkwo",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "WSH"
+  },
+  {
+   "game": "HOU @ WSH",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "player": "John Bates",
+   "sources": [
+    "Club"
+   ],
+   "team": "WSH"
+  },
+  {
+   "game": "LAC @ LV",
+   "kickoff": "2026-12-13T16:05:00-05:00",
+   "player": "Charlie Kolar",
+   "sources": [
+    "Club"
+   ],
+   "team": "LAC"
+  },
+  {
+   "game": "LAC @ LV",
+   "kickoff": "2026-12-13T16:05:00-05:00",
+   "player": "David Njoku",
+   "sources": [
+    "ESPN"
+   ],
+   "team": "LAC"
+  },
+  {
+   "game": "LAC @ LV",
+   "kickoff": "2026-12-13T16:05:00-05:00",
+   "player": "Brock Bowers",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "LV"
+  },
+  {
+   "game": "LAR @ SF",
+   "kickoff": "2026-12-13T16:25:00-05:00",
+   "player": "Colby Parkinson",
+   "sources": [
+    "Club"
+   ],
+   "team": "LAR"
+  },
+  {
+   "game": "LAR @ SF",
+   "kickoff": "2026-12-13T16:25:00-05:00",
+   "player": "Tyler Higbee",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "LAR"
+  },
+  {
+   "game": "NYG @ SEA",
+   "kickoff": "2026-12-13T16:25:00-05:00",
+   "player": "Isaiah Likely",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "NYG"
+  },
+  {
+   "game": "NYG @ SEA",
+   "kickoff": "2026-12-13T16:25:00-05:00",
+   "player": "AJ Barner",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "SEA"
+  },
+  {
+   "game": "LAR @ SF",
+   "kickoff": "2026-12-13T16:25:00-05:00",
+   "player": "George Kittle",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "SF"
+  },
+  {
+   "game": "BUF @ GB",
+   "kickoff": "2026-12-13T20:20:00-05:00",
+   "player": "Dalton Kincaid",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "BUF"
+  },
+  {
+   "game": "BUF @ GB",
+   "kickoff": "2026-12-13T20:20:00-05:00",
+   "player": "Tucker Kraft",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "GB"
+  },
+  {
+   "game": "PIT @ JAX",
+   "kickoff": "2026-12-14T20:15:00-05:00",
+   "player": "Brenton Strange",
+   "sources": [
+    "ESPN",
+    "Club"
+   ],
+   "team": "JAX"
+  },
+  {
+   "game": "PIT @ JAX",
+   "kickoff": "2026-12-14T20:15:00-05:00",
    "player": "Darnell Washington",
    "sources": [
     "Club"
@@ -551,43 +606,14 @@
    "team": "PIT"
   },
   {
-   "game": "HOU @ PIT",
-   "kickoff": "2026-12-06T20:20:00-05:00",
+   "game": "PIT @ JAX",
+   "kickoff": "2026-12-14T20:15:00-05:00",
    "player": "Pat Freiermuth",
    "sources": [
     "ESPN",
     "Club"
    ],
    "team": "PIT"
-  },
-  {
-   "game": "DAL @ SEA",
-   "kickoff": "2026-12-07T20:15:00-05:00",
-   "player": "Brevyn Spann-Ford",
-   "sources": [
-    "Club"
-   ],
-   "team": "DAL"
-  },
-  {
-   "game": "DAL @ SEA",
-   "kickoff": "2026-12-07T20:15:00-05:00",
-   "player": "Jake Ferguson",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "DAL"
-  },
-  {
-   "game": "DAL @ SEA",
-   "kickoff": "2026-12-07T20:15:00-05:00",
-   "player": "AJ Barner",
-   "sources": [
-    "ESPN",
-    "Club"
-   ],
-   "team": "SEA"
   }
  ],
  "stale": [],
@@ -598,13 +624,13 @@
     "Teagan Quitoriano",
     "Tip Reiman"
    ],
-   "game": "PHI @ ARI",
+   "game": "BYE",
    "ineligible": [
     "Trey McBride",
     "Elijah Higgins"
    ],
-   "kickoff": "2026-12-06T16:05:00-05:00",
-   "locked": true,
+   "kickoff": null,
+   "locked": false,
    "stale": []
   },
   "ATL": {
@@ -612,13 +638,13 @@
     "Austin Hooper",
     "Nick Muse"
    ],
-   "game": "DET @ ATL",
+   "game": "ATL @ CLE",
    "ineligible": [
     "Kyle Pitts Sr.",
     "Charlie Woerner"
    ],
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "locked": false,
    "stale": []
   },
   "BAL": {
@@ -627,27 +653,27 @@
     "Nick Vannett",
     "Durham Smythe"
    ],
-   "game": "BYE",
+   "game": "TB @ BAL",
    "ineligible": [
     "Mark Andrews",
     "Matt Hibner"
    ],
-   "kickoff": null,
+   "kickoff": "2026-12-13T13:00:00-05:00",
    "locked": false,
    "stale": []
   },
   "BUF": {
    "backups": [
     "Dawson Knox",
-    "Keleki Latu",
-    "Jackson Hawes"
+    "Jackson Hawes",
+    "Keleki Latu"
    ],
-   "game": "BUF @ NE",
+   "game": "BUF @ GB",
    "ineligible": [
     "Dalton Kincaid"
    ],
-   "kickoff": "2026-12-06T16:25:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T20:20:00-05:00",
+   "locked": false,
    "stale": []
   },
   "CAR": {
@@ -657,29 +683,28 @@
     "Feleipe Franks",
     "Ja'Tavion Sanders"
    ],
-   "game": "CAR @ MIN",
+   "game": "NO @ CAR",
    "ineligible": [
     "Tommy Tremble"
    ],
-   "kickoff": "2026-12-06T16:25:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "locked": false,
    "stale": []
   },
   "CHI": {
    "backups": [
     "Sam Roush",
     "Stephen Carlson",
-    "Qadir Ismail",
     "Hayden Large",
     "Cole Kmet",
     "Nikola Kalinic"
    ],
-   "game": "JAX @ CHI",
+   "game": "CHI @ MIA",
    "ineligible": [
     "Colston Loveland"
    ],
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "locked": false,
    "stale": []
   },
   "CIN": {
@@ -689,13 +714,13 @@
     "Erick All Jr.",
     "Tanner Hudson"
    ],
-   "game": "CIN @ CLE",
+   "game": "KC @ CIN",
    "ineligible": [
     "Mike Gesicki",
     "Drew Sample"
    ],
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "locked": false,
    "stale": []
   },
   "CLE": {
@@ -705,12 +730,12 @@
     "Zaire Mitchell-Paden",
     "Joe Royer"
    ],
-   "game": "CIN @ CLE",
+   "game": "ATL @ CLE",
    "ineligible": [
     "Harold Fannin Jr."
    ],
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "locked": false,
    "stale": []
   },
   "DAL": {
@@ -719,13 +744,13 @@
     "James Mitchell",
     "Princeton Fant"
    ],
-   "game": "DAL @ SEA",
+   "game": "BYE",
    "ineligible": [
     "Jake Ferguson",
     "Brevyn Spann-Ford"
    ],
-   "kickoff": "2026-12-07T20:15:00-05:00",
-   "locked": true,
+   "kickoff": null,
+   "locked": false,
    "stale": []
   },
   "DEN": {
@@ -735,12 +760,12 @@
     "Dallen Bentley",
     "Caleb Lohner"
    ],
-   "game": "MIA @ DEN",
+   "game": "DEN @ NYJ",
    "ineligible": [
     "Evan Engram"
    ],
-   "kickoff": "2026-12-06T16:05:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "locked": false,
    "stale": []
   },
   "DET": {
@@ -748,12 +773,12 @@
     "Brock Wright",
     "Tyler Conklin"
    ],
-   "game": "DET @ ATL",
+   "game": "TEN @ DET",
    "ineligible": [
     "Sam LaPorta"
    ],
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "locked": false,
    "stale": []
   },
   "GB": {
@@ -764,27 +789,27 @@
     "Josh Whyle",
     "Thomas Yassmin"
    ],
-   "game": "GB @ NO",
+   "game": "BUF @ GB",
    "ineligible": [
     "Tucker Kraft"
    ],
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T20:20:00-05:00",
+   "locked": false,
    "stale": []
   },
   "HOU": {
    "backups": [
-    "Foster Moreau",
-    "Brevin Jordan",
     "Marlin Klein",
-    "Cade Stover"
+    "Foster Moreau",
+    "Cade Stover",
+    "Brevin Jordan"
    ],
-   "game": "HOU @ PIT",
+   "game": "HOU @ WSH",
    "ineligible": [
     "Dalton Schultz"
    ],
-   "kickoff": "2026-12-06T20:20:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "locked": false,
    "stale": []
   },
   "IND": {
@@ -795,26 +820,26 @@
     "Mo Alie-Cox",
     "Carson Towt"
    ],
-   "game": "BYE",
+   "game": "IND @ PHI",
    "ineligible": [
     "Tyler Warren"
    ],
-   "kickoff": null,
+   "kickoff": "2026-12-13T13:00:00-05:00",
    "locked": false,
    "stale": []
   },
   "JAX": {
    "backups": [
     "Nate Boerkircher",
-    "Quintin Morris",
-    "Tanner Koziol"
+    "Tanner Koziol",
+    "Quintin Morris"
    ],
-   "game": "JAX @ CHI",
+   "game": "PIT @ JAX",
    "ineligible": [
     "Brenton Strange"
    ],
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-14T20:15:00-05:00",
+   "locked": false,
    "stale": []
   },
   "KC": {
@@ -825,25 +850,25 @@
     "Jared Wiley",
     "John Michael Gyllenborg"
    ],
-   "game": "KC @ LAR",
+   "game": "KC @ CIN",
    "ineligible": [
     "Travis Kelce"
    ],
-   "kickoff": "2026-12-03T20:15:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "locked": false,
    "stale": []
   },
   "LAC": {
    "backups": [
-    "David Njoku",
     "Oronde Gadsden"
    ],
-   "game": "LAC @ TB",
+   "game": "LAC @ LV",
    "ineligible": [
+    "David Njoku",
     "Charlie Kolar"
    ],
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T16:05:00-05:00",
+   "locked": false,
    "stale": []
   },
   "LAR": {
@@ -853,13 +878,13 @@
     "Davis Allen",
     "Terrance Ferguson"
    ],
-   "game": "KC @ LAR",
+   "game": "LAR @ SF",
    "ineligible": [
     "Tyler Higbee",
     "Colby Parkinson"
    ],
-   "kickoff": "2026-12-03T20:15:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T16:25:00-05:00",
+   "locked": false,
    "stale": []
   },
   "LV": {
@@ -868,27 +893,27 @@
     "Ian Thomas",
     "Carter Runyon"
    ],
-   "game": "BYE",
+   "game": "LAC @ LV",
    "ineligible": [
     "Brock Bowers"
    ],
-   "kickoff": null,
+   "kickoff": "2026-12-13T16:05:00-05:00",
    "locked": false,
    "stale": []
   },
   "MIA": {
    "backups": [
     "Will Kacmarek",
-    "Seydou Traore",
     "Justin Joly",
+    "Seydou Traore",
     "Cole Turner"
    ],
-   "game": "MIA @ DEN",
+   "game": "CHI @ MIA",
    "ineligible": [
     "Greg Dulcich"
    ],
-   "kickoff": "2026-12-06T16:05:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "locked": false,
    "stale": []
   },
   "MIN": {
@@ -897,12 +922,12 @@
     "Gavin Bartholomew",
     "Josh Oliver"
    ],
-   "game": "CAR @ MIN",
+   "game": "MIN @ NE",
    "ineligible": [
     "T.J. Hockenson"
    ],
-   "kickoff": "2026-12-06T16:25:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-10T20:15:00-05:00",
+   "locked": false,
    "stale": []
   },
   "NE": {
@@ -911,12 +936,12 @@
     "Cameron Latu",
     "Julian Hill"
    ],
-   "game": "BUF @ NE",
+   "game": "MIN @ NE",
    "ineligible": [
     "Hunter Henry"
    ],
-   "kickoff": "2026-12-06T16:25:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-10T20:15:00-05:00",
+   "locked": false,
    "stale": []
   },
   "NO": {
@@ -925,12 +950,12 @@
     "Oscar Delp",
     "Moliki Matavao"
    ],
-   "game": "GB @ NO",
+   "game": "NO @ CAR",
    "ineligible": [
     "Juwan Johnson"
    ],
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "locked": false,
    "stale": []
   },
   "NYG": {
@@ -939,12 +964,12 @@
     "Thomas Fidone II",
     "Theo Johnson"
    ],
-   "game": "SF @ NYG",
+   "game": "NYG @ SEA",
    "ineligible": [
     "Isaiah Likely"
    ],
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T16:25:00-05:00",
+   "locked": false,
    "stale": []
   },
   "NYJ": {
@@ -953,41 +978,41 @@
     "Andrew Beck",
     "Jelani Woods"
    ],
-   "game": "BYE",
+   "game": "DEN @ NYJ",
    "ineligible": [
     "Mason Taylor",
     "Jeremy Ruckert"
    ],
-   "kickoff": null,
+   "kickoff": "2026-12-13T13:00:00-05:00",
    "locked": false,
    "stale": []
   },
   "PHI": {
    "backups": [
-    "Johnny Mundt",
-    "Zach Ertz",
     "Eli Stowers",
-    "Grant Calcaterra"
+    "Johnny Mundt",
+    "Grant Calcaterra",
+    "Zach Ertz"
    ],
-   "game": "PHI @ ARI",
+   "game": "IND @ PHI",
    "ineligible": [
     "Dallas Goedert"
    ],
-   "kickoff": "2026-12-06T16:05:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "locked": false,
    "stale": []
   },
   "PIT": {
    "backups": [
     "Robert Tonyan"
    ],
-   "game": "HOU @ PIT",
+   "game": "PIT @ JAX",
    "ineligible": [
     "Pat Freiermuth",
     "Darnell Washington"
    ],
-   "kickoff": "2026-12-06T20:20:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-14T20:15:00-05:00",
+   "locked": false,
    "stale": []
   },
   "SEA": {
@@ -996,12 +1021,12 @@
     "Eric Saubert",
     "Elijah Arroyo"
    ],
-   "game": "DAL @ SEA",
+   "game": "NYG @ SEA",
    "ineligible": [
     "AJ Barner"
    ],
-   "kickoff": "2026-12-07T20:15:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T16:25:00-05:00",
+   "locked": false,
    "stale": []
   },
   "SF": {
@@ -1010,12 +1035,12 @@
     "Brayden Willis",
     "Jake Tonges"
    ],
-   "game": "SF @ NYG",
+   "game": "LAR @ SF",
    "ineligible": [
     "George Kittle"
    ],
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T16:25:00-05:00",
+   "locked": false,
    "stale": []
   },
   "TB": {
@@ -1024,12 +1049,12 @@
     "Payne Durham",
     "Ko Kieft"
    ],
-   "game": "LAC @ TB",
+   "game": "TB @ BAL",
    "ineligible": [
     "Cade Otton"
    ],
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "locked": false,
    "stale": []
   },
   "TEN": {
@@ -1039,12 +1064,12 @@
     "Kylen Granson",
     "Jaren Kanak"
    ],
-   "game": "WSH @ TEN",
+   "game": "TEN @ DET",
    "ineligible": [
     "Gunnar Helm"
    ],
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "locked": false,
    "stale": []
   },
   "WSH": {
@@ -1052,15 +1077,15 @@
     "Ben Sinnott",
     "Colson Yankoff"
    ],
-   "game": "WSH @ TEN",
+   "game": "HOU @ WSH",
    "ineligible": [
     "Chig Okonkwo",
     "John Bates"
    ],
-   "kickoff": "2026-12-06T13:00:00-05:00",
-   "locked": true,
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "locked": false,
    "stale": []
   }
  },
- "week": 13
+ "week": 14
 }
