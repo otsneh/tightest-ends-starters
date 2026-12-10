@@ -145,100 +145,100 @@
    "team": "DET"
   },
   {
+   "player": "Blake Whiteheart",
+   "player_id": "11201",
+   "rank": 25,
+   "team": "CLE"
+  },
+  {
    "player": "Joel Wilson",
    "player_id": "11113",
-   "rank": 25,
+   "rank": 26,
    "team": "TEN"
   },
   {
    "player": "Jared Wiley",
    "player_id": "11595",
-   "rank": 26,
+   "rank": 27,
    "team": "KC"
   },
   {
    "player": "Brevin Jordan",
    "player_id": "7568",
-   "rank": 27,
+   "rank": 28,
    "team": "HOU"
   },
   {
    "player": "Oscar Delp",
    "player_id": "13319",
-   "rank": 28,
+   "rank": 29,
    "team": "NO"
   },
   {
    "player": "Elijah Arroyo",
    "player_id": "12521",
-   "rank": 29,
+   "rank": 30,
    "team": "SEA"
   },
   {
    "player": "Julian Hill",
    "player_id": "11371",
-   "rank": 30,
+   "rank": 31,
    "team": "NE"
   },
   {
    "player": "Bauer Sharp",
    "player_id": "13308",
-   "rank": 31,
+   "rank": 32,
    "team": "TB"
   },
   {
    "player": "Carson Towt",
    "player_id": "13407",
-   "rank": 32,
+   "rank": 33,
    "team": "IND"
   },
   {
    "player": "Justin Joly",
    "player_id": "13400",
-   "rank": 33,
+   "rank": 34,
    "team": "MIA"
   },
   {
    "player": "David Martin-Robinson",
    "player_id": "12357",
-   "rank": 34,
+   "rank": 35,
    "team": "TEN"
   },
   {
    "player": "Devin Culp",
    "player_id": "11820",
-   "rank": 35,
+   "rank": 36,
    "team": "MIN"
   },
   {
    "player": "Cole Kmet",
    "player_id": "6826",
-   "rank": 36,
+   "rank": 37,
    "team": "CHI"
   },
   {
    "player": "Evan Svoboda",
    "player_id": "13630",
-   "rank": 37,
+   "rank": 38,
    "team": "NO"
   },
   {
    "player": "Ty Pezza",
    "player_id": "13705",
-   "rank": 38,
+   "rank": 39,
    "team": "BAL"
   },
   {
    "player": "Moliki Matavao",
    "player_id": "12480",
-   "rank": 39,
-   "team": "NO"
-  },
-  {
-   "player": "Jack Doyle",
-   "player_id": "1706",
    "rank": 40,
-   "team": "IND"
+   "team": "NO"
   }
  ],
  "bye": [
