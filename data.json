@@ -927,7 +927,7 @@
     "T.J. Hockenson"
    ],
    "kickoff": "2026-12-10T20:15:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "NE": {
@@ -941,7 +941,7 @@
     "Hunter Henry"
    ],
    "kickoff": "2026-12-10T20:15:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "NO": {
