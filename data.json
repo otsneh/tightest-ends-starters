@@ -870,7 +870,7 @@
     "Charlie Kolar"
    ],
    "kickoff": "2026-12-13T16:05:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "LAR": {
@@ -900,7 +900,7 @@
     "Brock Bowers"
    ],
    "kickoff": "2026-12-13T16:05:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "MIA": {
