@@ -886,7 +886,7 @@
     "Colby Parkinson"
    ],
    "kickoff": "2026-12-13T16:25:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "LV": {
@@ -971,7 +971,7 @@
     "Isaiah Likely"
    ],
    "kickoff": "2026-12-13T16:25:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "NYJ": {
@@ -1028,7 +1028,7 @@
     "AJ Barner"
    ],
    "kickoff": "2026-12-13T16:25:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "SF": {
@@ -1042,7 +1042,7 @@
     "George Kittle"
    ],
    "kickoff": "2026-12-13T16:25:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "TB": {
