@@ -169,76 +169,76 @@
    "team": "HOU"
   },
   {
-   "player": "Oscar Delp",
-   "player_id": "13319",
-   "rank": 29,
-   "team": "NO"
-  },
-  {
    "player": "Elijah Arroyo",
    "player_id": "12521",
-   "rank": 30,
+   "rank": 29,
    "team": "SEA"
   },
   {
    "player": "Julian Hill",
    "player_id": "11371",
-   "rank": 31,
+   "rank": 30,
    "team": "NE"
   },
   {
    "player": "Bauer Sharp",
    "player_id": "13308",
-   "rank": 32,
+   "rank": 31,
    "team": "TB"
   },
   {
    "player": "Carson Towt",
    "player_id": "13407",
-   "rank": 33,
+   "rank": 32,
    "team": "IND"
   },
   {
    "player": "Justin Joly",
    "player_id": "13400",
-   "rank": 34,
+   "rank": 33,
    "team": "MIA"
   },
   {
    "player": "David Martin-Robinson",
    "player_id": "12357",
-   "rank": 35,
+   "rank": 34,
    "team": "TEN"
   },
   {
    "player": "Devin Culp",
    "player_id": "11820",
-   "rank": 36,
+   "rank": 35,
    "team": "MIN"
   },
   {
    "player": "Cole Kmet",
    "player_id": "6826",
-   "rank": 37,
+   "rank": 36,
    "team": "CHI"
   },
   {
    "player": "Evan Svoboda",
    "player_id": "13630",
-   "rank": 38,
+   "rank": 37,
    "team": "NO"
   },
   {
    "player": "Ty Pezza",
    "player_id": "13705",
-   "rank": 39,
+   "rank": 38,
    "team": "BAL"
   },
   {
    "player": "Moliki Matavao",
    "player_id": "12480",
-   "rank": 40,
+   "rank": 39,
    "team": "NO"
+  },
+  {
+   "player": "Jack Doyle",
+   "player_id": "1706",
+   "rank": 40,
+   "team": "IND"
   }
  ],
  "bye": [
@@ -695,6 +695,7 @@
    "backups": [
     "Sam Roush",
     "Stephen Carlson",
+    "Qadir Ismail",
     "Hayden Large",
     "Cole Kmet",
     "Nikola Kalinic"
@@ -817,6 +818,7 @@
     "Will Mallory",
     "Drew Ogletree",
     "Pharaoh Brown",
+    "Harrison Bryant",
     "Mo Alie-Cox",
     "Carson Towt"
    ],
