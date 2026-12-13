@@ -644,7 +644,7 @@
     "Charlie Woerner"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "BAL": {
@@ -659,7 +659,7 @@
     "Matt Hibner"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "BUF": {
@@ -688,7 +688,7 @@
     "Tommy Tremble"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "CHI": {
@@ -705,7 +705,7 @@
     "Colston Loveland"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "CIN": {
@@ -721,7 +721,7 @@
     "Drew Sample"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "CLE": {
@@ -736,7 +736,7 @@
     "Harold Fannin Jr."
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "DAL": {
@@ -766,7 +766,7 @@
     "Evan Engram"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "DET": {
@@ -779,7 +779,7 @@
     "Sam LaPorta"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "GB": {
@@ -810,7 +810,7 @@
     "Dalton Schultz"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "IND": {
@@ -827,7 +827,7 @@
     "Tyler Warren"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "JAX": {
@@ -857,7 +857,7 @@
     "Travis Kelce"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "LAC": {
@@ -915,7 +915,7 @@
     "Greg Dulcich"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "MIN": {
@@ -957,7 +957,7 @@
     "Juwan Johnson"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "NYG": {
@@ -986,7 +986,7 @@
     "Jeremy Ruckert"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "PHI": {
@@ -1001,7 +1001,7 @@
     "Dallas Goedert"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "PIT": {
@@ -1056,7 +1056,7 @@
     "Cade Otton"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "TEN": {
@@ -1071,7 +1071,7 @@
     "Gunnar Helm"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "WSH": {
@@ -1085,7 +1085,7 @@
     "John Bates"
    ],
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   }
  },
