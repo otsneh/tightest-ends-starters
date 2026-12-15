@@ -841,7 +841,7 @@
     "Brenton Strange"
    ],
    "kickoff": "2026-12-14T20:15:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "KC": {
@@ -1014,7 +1014,7 @@
     "Darnell Washington"
    ],
    "kickoff": "2026-12-14T20:15:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "SEA": {
