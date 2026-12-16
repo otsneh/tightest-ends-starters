@@ -659,7 +659,12 @@
    "team": "NE"
   }
  ],
- "stale": [],
+ "stale": [
+  [
+   "GB",
+   "club chart"
+  ]
+ ],
  "teams": {
   "ARI": {
    "backups": [
@@ -839,7 +844,9 @@
    ],
    "kickoff": "2026-12-20T13:00:00-05:00",
    "locked": false,
-   "stale": []
+   "stale": [
+    "club chart"
+   ]
   },
   "HOU": {
    "backups": [
