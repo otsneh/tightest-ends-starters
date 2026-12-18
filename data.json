@@ -921,7 +921,7 @@
     "Charlie Kolar"
    ],
    "kickoff": "2026-12-17T20:15:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "LAR": {
@@ -1094,7 +1094,7 @@
     "George Kittle"
    ],
    "kickoff": "2026-12-17T20:15:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "TB": {
