@@ -670,6 +670,7 @@
    "backups": [
     "Hunter Long",
     "Teagan Quitoriano",
+    "Shawn Bowman",
     "Tip Reiman"
    ],
    "game": "NYJ @ ARI",
@@ -721,15 +722,15 @@
     "Dalton Kincaid"
    ],
    "kickoff": "2026-12-19T20:20:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "CAR": {
    "backups": [
     "Darren Waller",
     "Mitchell Evans",
-    "Feleipe Franks",
-    "Ja'Tavion Sanders"
+    "Ja'Tavion Sanders",
+    "Feleipe Franks"
    ],
    "game": "CIN @ CAR",
    "ineligible": [
@@ -753,7 +754,7 @@
     "Colston Loveland"
    ],
    "kickoff": "2026-12-19T20:20:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "CIN": {
@@ -833,6 +834,7 @@
   "GB": {
    "backups": [
     "Mark Redman",
+    "Drake Dabney",
     "Tanner Arkin",
     "Luke Musgrave",
     "Josh Whyle",
@@ -866,12 +868,13 @@
   },
   "IND": {
    "backups": [
-    "Will Mallory",
     "Drew Ogletree",
     "Pharaoh Brown",
     "Harrison Bryant",
+    "Sean McKeon",
     "Mo Alie-Cox",
-    "Carson Towt"
+    "Carson Towt",
+    "Will Mallory"
    ],
    "game": "IND @ TEN",
    "ineligible": [
@@ -1053,7 +1056,7 @@
     "Dallas Goedert"
    ],
    "kickoff": "2026-12-19T17:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "PIT": {
@@ -1080,7 +1083,7 @@
     "AJ Barner"
    ],
    "kickoff": "2026-12-19T17:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "SF": {
