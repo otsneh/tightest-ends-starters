@@ -828,7 +828,7 @@
     "Sam LaPorta"
    ],
    "kickoff": "2026-12-20T20:20:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "GB": {
@@ -984,7 +984,7 @@
     "T.J. Hockenson"
    ],
    "kickoff": "2026-12-20T20:20:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "NE": {
