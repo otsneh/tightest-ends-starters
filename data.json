@@ -139,106 +139,106 @@
    "team": "SEA"
   },
   {
+   "player": "John FitzPatrick",
+   "player_id": "8500",
+   "rank": 24,
+   "team": "KC"
+  },
+  {
    "player": "Bronson Kaufusi",
    "player_id": "3239",
-   "rank": 24,
+   "rank": 25,
    "team": "GB"
   },
   {
    "player": "Drake Dabney",
    "player_id": "13210",
-   "rank": 25,
+   "rank": 26,
    "team": "GB"
   },
   {
    "player": "Miles Kitselman",
    "player_id": "13431",
-   "rank": 26,
+   "rank": 27,
    "team": "DET"
   },
   {
    "player": "Blake Whiteheart",
    "player_id": "11201",
-   "rank": 27,
+   "rank": 28,
    "team": "CLE"
   },
   {
    "player": "Joel Wilson",
    "player_id": "11113",
-   "rank": 28,
+   "rank": 29,
    "team": "TEN"
   },
   {
    "player": "Jared Wiley",
    "player_id": "11595",
-   "rank": 29,
+   "rank": 30,
    "team": "KC"
   },
   {
    "player": "Princeton Fant",
    "player_id": "11508",
-   "rank": 30,
+   "rank": 31,
    "team": "DAL"
   },
   {
    "player": "Hunter Long",
    "player_id": "7535",
-   "rank": 31,
+   "rank": 32,
    "team": "ARI"
   },
   {
    "player": "Brevin Jordan",
    "player_id": "7568",
-   "rank": 32,
+   "rank": 33,
    "team": "HOU"
   },
   {
    "player": "Elijah Arroyo",
    "player_id": "12521",
-   "rank": 33,
+   "rank": 34,
    "team": "SEA"
   },
   {
    "player": "Julian Hill",
    "player_id": "11371",
-   "rank": 34,
+   "rank": 35,
    "team": "NE"
   },
   {
    "player": "Bauer Sharp",
    "player_id": "13308",
-   "rank": 35,
+   "rank": 36,
    "team": "TB"
   },
   {
    "player": "Carson Towt",
    "player_id": "13407",
-   "rank": 36,
+   "rank": 37,
    "team": "IND"
   },
   {
    "player": "Justin Joly",
    "player_id": "13400",
-   "rank": 37,
+   "rank": 38,
    "team": "MIA"
   },
   {
    "player": "David Martin-Robinson",
    "player_id": "12357",
-   "rank": 38,
+   "rank": 39,
    "team": "TEN"
   },
   {
    "player": "Devin Culp",
    "player_id": "11820",
-   "rank": 39,
-   "team": "MIN"
-  },
-  {
-   "player": "Cole Kmet",
-   "player_id": "6826",
    "rank": 40,
-   "team": "CHI"
+   "team": "MIN"
   }
  ],
  "bye": [],
