@@ -606,6 +606,7 @@
    "kickoff": "2026-12-27T20:20:00-05:00",
    "player": "Brevyn Spann-Ford",
    "sources": [
+    "ESPN",
     "Club"
    ],
    "team": "DAL"
@@ -615,7 +616,6 @@
    "kickoff": "2026-12-27T20:20:00-05:00",
    "player": "Jake Ferguson",
    "sources": [
-    "ESPN",
     "Club"
    ],
    "team": "DAL"
@@ -782,8 +782,8 @@
    ],
    "game": "JAX @ DAL",
    "ineligible": [
-    "Jake Ferguson",
-    "Brevyn Spann-Ford"
+    "Brevyn Spann-Ford",
+    "Jake Ferguson"
    ],
    "kickoff": "2026-12-27T20:20:00-05:00",
    "locked": false,
