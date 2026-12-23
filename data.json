@@ -61,184 +61,184 @@
    "team": "CIN"
   },
   {
+   "player": "RJ Maryland",
+   "player_id": "13430",
+   "rank": 11,
+   "team": "PIT"
+  },
+  {
    "player": "Messiah Swinson",
    "player_id": "12154",
-   "rank": 11,
+   "rank": 12,
    "team": "CAR"
   },
   {
    "player": "Cameron Latu",
    "player_id": "10210",
-   "rank": 12,
+   "rank": 13,
    "team": "NE"
   },
   {
    "player": "Lucas Krull",
    "player_id": "8249",
-   "rank": 13,
+   "rank": 14,
    "team": "DEN"
   },
   {
    "player": "Khalil Dinkins",
    "player_id": "13432",
-   "rank": 14,
+   "rank": 15,
    "team": "SF"
   },
   {
    "player": "Brenden Bates",
    "player_id": "12374",
-   "rank": 15,
+   "rank": 16,
    "team": "JAX"
   },
   {
    "player": "Carter Runyon",
    "player_id": "13122",
-   "rank": 16,
+   "rank": 17,
    "team": "LV"
   },
   {
    "player": "Patrick Murtagh",
    "player_id": "11245",
-   "rank": 17,
+   "rank": 18,
    "team": "NO"
   },
   {
    "player": "Nick Vannett",
    "player_id": "3258",
-   "rank": 18,
+   "rank": 19,
    "team": "BAL"
   },
   {
    "player": "Caleb Lohner",
    "player_id": "12735",
-   "rank": 19,
+   "rank": 20,
    "team": "DEN"
   },
   {
    "player": "Ian Thomas",
    "player_id": "4995",
-   "rank": 20,
+   "rank": 21,
    "team": "LV"
   },
   {
    "player": "Pharaoh Brown",
    "player_id": "4443",
-   "rank": 21,
+   "rank": 22,
    "team": "IND"
   },
   {
    "player": "Ben Sims",
    "player_id": "11082",
-   "rank": 22,
+   "rank": 23,
    "team": "SEA"
   },
   {
    "player": "Bronson Kaufusi",
    "player_id": "3239",
-   "rank": 23,
+   "rank": 24,
    "team": "GB"
   },
   {
    "player": "Drake Dabney",
    "player_id": "13210",
-   "rank": 24,
+   "rank": 25,
    "team": "GB"
   },
   {
    "player": "Miles Kitselman",
    "player_id": "13431",
-   "rank": 25,
+   "rank": 26,
    "team": "DET"
   },
   {
    "player": "Blake Whiteheart",
    "player_id": "11201",
-   "rank": 26,
+   "rank": 27,
    "team": "CLE"
   },
   {
    "player": "Joel Wilson",
    "player_id": "11113",
-   "rank": 27,
+   "rank": 28,
    "team": "TEN"
   },
   {
    "player": "Jared Wiley",
    "player_id": "11595",
-   "rank": 28,
+   "rank": 29,
    "team": "KC"
   },
   {
    "player": "Princeton Fant",
    "player_id": "11508",
-   "rank": 29,
+   "rank": 30,
    "team": "DAL"
   },
   {
    "player": "Hunter Long",
    "player_id": "7535",
-   "rank": 30,
+   "rank": 31,
    "team": "ARI"
   },
   {
    "player": "Brevin Jordan",
    "player_id": "7568",
-   "rank": 31,
+   "rank": 32,
    "team": "HOU"
   },
   {
    "player": "Elijah Arroyo",
    "player_id": "12521",
-   "rank": 32,
+   "rank": 33,
    "team": "SEA"
   },
   {
    "player": "Julian Hill",
    "player_id": "11371",
-   "rank": 33,
+   "rank": 34,
    "team": "NE"
   },
   {
    "player": "Bauer Sharp",
    "player_id": "13308",
-   "rank": 34,
+   "rank": 35,
    "team": "TB"
   },
   {
    "player": "Carson Towt",
    "player_id": "13407",
-   "rank": 35,
+   "rank": 36,
    "team": "IND"
   },
   {
    "player": "Justin Joly",
    "player_id": "13400",
-   "rank": 36,
+   "rank": 37,
    "team": "MIA"
   },
   {
    "player": "David Martin-Robinson",
    "player_id": "12357",
-   "rank": 37,
+   "rank": 38,
    "team": "TEN"
   },
   {
    "player": "Devin Culp",
    "player_id": "11820",
-   "rank": 38,
+   "rank": 39,
    "team": "MIN"
   },
   {
    "player": "Cole Kmet",
    "player_id": "6826",
-   "rank": 39,
-   "team": "CHI"
-  },
-  {
-   "player": "Evan Svoboda",
-   "player_id": "13630",
    "rank": 40,
-   "team": "NO"
+   "team": "CHI"
   }
  ],
  "bye": [],
