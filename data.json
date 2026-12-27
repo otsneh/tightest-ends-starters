@@ -709,7 +709,7 @@
     "Dalton Kincaid"
    ],
    "kickoff": "2026-12-25T16:30:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "CAR": {
@@ -741,7 +741,7 @@
     "Colston Loveland"
    ],
    "kickoff": "2026-12-25T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "CIN": {
@@ -757,7 +757,7 @@
     "Drew Sample"
    ],
    "kickoff": "2026-12-26T16:30:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "CLE": {
@@ -802,7 +802,7 @@
     "Evan Engram"
    ],
    "kickoff": "2026-12-25T16:30:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "DET": {
@@ -832,7 +832,7 @@
     "Jonnu Smith"
    ],
    "kickoff": "2026-12-25T13:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "HOU": {
@@ -864,7 +864,7 @@
     "Tyler Warren"
    ],
    "kickoff": "2026-12-26T16:30:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "JAX": {
@@ -922,7 +922,7 @@
     "Tyler Higbee"
    ],
    "kickoff": "2026-12-25T20:15:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "LV": {
@@ -966,7 +966,7 @@
     "T.J. Hockenson"
    ],
    "kickoff": "2026-12-26T20:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "NE": {
@@ -1066,7 +1066,7 @@
     "AJ Barner"
    ],
    "kickoff": "2026-12-25T20:15:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "SF": {
@@ -1123,7 +1123,7 @@
     "John Bates"
    ],
    "kickoff": "2026-12-26T20:00:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   }
  },
