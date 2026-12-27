@@ -936,7 +936,7 @@
     "Brock Bowers"
    ],
    "kickoff": "2026-12-27T16:05:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "MIA": {
@@ -1109,7 +1109,7 @@
     "Gunnar Helm"
    ],
    "kickoff": "2026-12-27T16:05:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "WSH": {
