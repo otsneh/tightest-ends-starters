@@ -787,7 +787,7 @@
     "Jake Ferguson"
    ],
    "kickoff": "2026-12-27T20:20:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "DEN": {
@@ -878,7 +878,7 @@
     "Brenton Strange"
    ],
    "kickoff": "2026-12-27T20:20:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "KC": {
