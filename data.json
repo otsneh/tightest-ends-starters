@@ -815,7 +815,7 @@
     "Sam LaPorta"
    ],
    "kickoff": "2026-12-28T20:15:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "GB": {
@@ -1009,7 +1009,7 @@
     "Isaiah Likely"
    ],
    "kickoff": "2026-12-28T20:15:00-05:00",
-   "locked": false,
+   "locked": true,
    "stale": []
   },
   "NYJ": {
